@@ -53,3 +53,8 @@ Ryan Srofe is working on updating our existing documentation to use Docusaurus a
 
 - Migration to docusaurus ⚪ 
 - Large docs update to incorporate changes to the CLI/create-spectacle and streamline the getting-started guide. I envision a somewhat significant overhaul to the documentation that will take its own set of considerations. ❌ (TODO: Ensure we have a ticket for this)
+
+## Upcoming Features
+
+- We recently added [SlideLayout helpers](https://github.com/FormidableLabs/spectacle/pull/1123) to streamline the creation of some common slide layouts. We'd like to vastly expand that list of slide layouts.
+- ...
