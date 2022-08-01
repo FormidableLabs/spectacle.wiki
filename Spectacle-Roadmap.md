@@ -26,8 +26,8 @@ This batch of work requires the following:
 
 - Initial setup of `create-spectacle` ✅ 
 - Automate the testing of generated projects [#1146](https://github.com/FormidableLabs/spectacle/issues/1146) ⚪ 
-- Publishing `create-spectacle` and ensuring `yarn create spectacle` etc. work properly. ❌ (TODO: Ensure we have a ticket for this)
-- Interactive prompts for options. ❌ (TODO: Ensure we have a ticket for this)
+- Publishing `create-spectacle` and ensuring `yarn create spectacle` etc. work properly. ❌ [#1172](https://github.com/FormidableLabs/spectacle/issues/1172)
+- Interactive prompts for options. ❌ [#1173](https://github.com/FormidableLabs/spectacle/issues/1173)
 
 ## `spectacle-cli`
 
@@ -35,9 +35,9 @@ We plan to migrate [`spectacle-cli`](https://github.com/FormidableLabs/spectacle
 
 This requires the following work:
 
-- Initial setup of the CLI in the monorepo, including a TS build workflow. ❌ (TODO: Ensure we have a ticket for this)
-- Finalize migrating CLI into monorepo (migrating existing functionality). ❌ (TODO: Ensure we have a ticket for this)
-- Ensuring changesets publishing works as expected. ❌ (TODO: Ensure we have a ticket for this)
+- Migration of `spectacle-cli` to the monorepo ❌ [#1174](https://github.com/FormidableLabs/spectacle/issues/1174)
+- Ensuring changesets publishing works as expected. ❌ [#1175](https://github.com/FormidableLabs/spectacle/issues/1175)
+- Drop boilerplate-generation functionality from `spectacle-cli`. ❌ [#1176](https://github.com/FormidableLabs/spectacle/issues/1176)
 
 ## `spectacle-mdx-loader`
 
