@@ -27,6 +27,7 @@ This batch of work requires the following:
 - Initial setup of `create-spectacle` ✅ 
 - Automate the testing of generated projects [#1146](https://github.com/FormidableLabs/spectacle/issues/1146) ⚪ 
 - Publishing `create-spectacle` and ensuring `yarn create spectacle` etc. work properly. ❌ [#1172](https://github.com/FormidableLabs/spectacle/issues/1172)
+- Force flag for (optionally) clobbering existing directory. ❌ [#1177](https://github.com/FormidableLabs/spectacle/issues/1177)
 - Interactive prompts for options. ❌ [#1173](https://github.com/FormidableLabs/spectacle/issues/1173)
 
 ## `spectacle-cli`
