@@ -44,16 +44,15 @@ This requires the following work:
 
 Similar to `spectacle-cli`, we want to migrate [`spectacle-mdx-loader`](https://github.com/FormidableLabs/spectacle-mdx-loader) into the monorepo. This will require a similar process as the CLI migration.
 
-- Initial setup of the CLI in the monorepo, including a TS build workflow. ❌ (TODO: Ensure we have a ticket for this)
-- Finalize migrating mdx-loader into monorepo (migrating existing functionality). ❌ (TODO: Ensure we have a ticket for this)
-- Ensuring changesets publishing works as expected. ❌ (TODO: Ensure we have a ticket for this)
+- Initial setup of the `mdx-loader` in the monorepo and migrate existing code. ❌ [#1178](https://github.com/FormidableLabs/spectacle/issues/1178)
+- Ensuring changesets publishing works as expected. ❌ [#1179](https://github.com/FormidableLabs/spectacle/issues/1179)
 
 ## Documentation
 
 Ryan Srofe is working on updating our existing documentation to use Docusaurus and be branded more on-brand with Formidable. We'd love to see the docs overhauled to be sexier, and more streamlined so that it's easier to tell how to get up and running with Spectacle.
 
 - Migration to docusaurus ⚪ 
-- Large docs update to incorporate changes to the CLI/create-spectacle and streamline the getting-started guide. I envision a somewhat significant overhaul to the documentation that will take its own set of considerations. ❌ (TODO: Ensure we have a ticket for this)
+- Large docs update to incorporate changes to the CLI/create-spectacle and streamline the getting-started guide. I envision a somewhat significant overhaul to the documentation that will take its own set of considerations. ❌
 
 ## Upcoming Features
 
