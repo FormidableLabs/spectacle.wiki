@@ -26,9 +26,11 @@ This batch of work requires the following:
 
 - Initial setup of `create-spectacle` ✅ 
 - Automate the testing of generated projects [#1146](https://github.com/FormidableLabs/spectacle/issues/1146), completed via [#1185](https://github.com/FormidableLabs/spectacle/pull/1185) ✅
-- Publishing `create-spectacle` and ensuring `yarn create spectacle` etc. work properly. ❌ [#1172](https://github.com/FormidableLabs/spectacle/issues/1172)
-- Force flag for (optionally) clobbering existing directory. ❌ [#1177](https://github.com/FormidableLabs/spectacle/issues/1177)
-- Interactive prompts for options. ❌ [#1173](https://github.com/FormidableLabs/spectacle/issues/1173)
+- Publishing `create-spectacle` and ensuring `yarn create spectacle` etc. work properly. ✅
+- Force flag for (optionally) clobbering existing directory. ✅ via [#1195](https://github.com/FormidableLabs/spectacle/pull/1195)
+- Interactive prompts for options. ✅ via [#1195](https://github.com/FormidableLabs/spectacle/pull/1195)
+- Generate READMEs for created projects ❌ [#1196](https://github.com/FormidableLabs/spectacle/issues/1196)
+- MDX support ❌ [#1198](https://github.com/FormidableLabs/spectacle/issues/1198)
 
 ## `spectacle-cli`
 
