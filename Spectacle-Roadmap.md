@@ -29,7 +29,7 @@ This batch of work requires the following:
 - Publishing `create-spectacle` and ensuring `yarn create spectacle` etc. work properly. ✅
 - Force flag for (optionally) clobbering existing directory. ✅ via [#1195](https://github.com/FormidableLabs/spectacle/pull/1195)
 - Interactive prompts for options. ✅ via [#1195](https://github.com/FormidableLabs/spectacle/pull/1195)
-- Generate READMEs for created projects ❌ [#1196](https://github.com/FormidableLabs/spectacle/issues/1196)
+- Generate READMEs for created projects [#1196](https://github.com/FormidableLabs/spectacle/issues/1196). ✅ via [#1200](https://github.com/FormidableLabs/spectacle/pull/1200)
 - MDX support ❌ [#1198](https://github.com/FormidableLabs/spectacle/issues/1198)
 
 ## `spectacle-cli`
