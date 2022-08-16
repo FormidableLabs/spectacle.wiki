@@ -6,7 +6,7 @@ One active initiative is converting the `spectacle` repo into a monorepo using `
 
 - [pnpm migration PR](https://github.com/FormidableLabs/spectacle/pull/1139) ✅ 
 - [changesets PR](https://github.com/FormidableLabs/spectacle/pull/1143) ✅ 
-- wireit: _in progress_ ⚪ 
+- wireit ✅
 
 Once this tooling is in place, we can begin to migrate other spectacle-related repos into the monorepo, including [`spectacle-cli`](https://github.com/FormidableLabs/spectacle-cli) and [`spectacle-mdx-loader`](https://github.com/FormidableLabs/spectacle-mdx-loader).
 
